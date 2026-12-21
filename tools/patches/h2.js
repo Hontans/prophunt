@@ -1,0 +1,1 @@
+const {run,sleep,end}=require('./hunt.js');(async()=>{const pid=+process.argv[2];for(const c of process.argv.slice(3)){if(/^sleep/.test(c)){await sleep(+c.slice(6));continue}console.log('> '+c+'\n'+(await run(c,pid)).slice(0,1500))}end()})()

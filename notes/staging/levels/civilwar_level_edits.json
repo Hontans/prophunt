@@ -1,0 +1,1324 @@
+{
+ "format": 6,
+ "level": "civilwar",
+ "entities": {
+  "edited": [],
+  "added": [
+   {
+    "guid": "f2ca3c8c-284e-5651-ab73-739335978a10",
+    "id": 39700,
+    "name": "PropHunt_Cannon-com_h",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Cannon",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a1b-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1451.5,
+      992.97,
+      52.08
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.8660254037844386,
+      0.5000000000000001
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "6c69d67e-c31e-53e0-9106-b798bf812bcd",
+    "id": 39701,
+    "name": "PropHunt_Tree-com_h",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Tree",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a17-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1466.06,
+      935.01,
+      51.69
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.5519369853120581,
+      0.8338858220671682
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "959cd8dc-5d36-51bb-b246-3b9b549baa28",
+    "id": 39702,
+    "name": "PropHunt_Bush-com_h",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Bush",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a1d-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1404.37,
+      953.43,
+      52
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.838670567945424,
+      0.5446390350150271
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "057017a3-a2e9-56ad-bf85-fabedbb3de3f",
+    "id": 39703,
+    "name": "PropHunt_Sacks-com_h",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Sacks",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a19-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1405.47,
+      919,
+      53.49
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.9862856015372314,
+      0.1650476058606776
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "969f11c3-9f1b-5892-98c6-12a1e28812ab",
+    "id": 39704,
+    "name": "PropHunt_Workbench-com_h",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Workbench",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a15-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1434.419,
+      952.841,
+      52.11
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.9702957262759965,
+      -0.24192189559966779
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "4762362a-9b4e-5842-b485-6f43d393aa0c",
+    "id": 39705,
+    "name": "PropHunt_Fence-com_h",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Fence",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a1e-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1433.141,
+      933.721,
+      57.11
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.13052619222005157,
+      -0.9914448613738104
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "c4101d46-9586-54fc-8709-437a823557ab",
+    "id": 39706,
+    "name": "PropHunt_Sack-com_h",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Sack",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a18-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1436.439,
+      1001.091,
+      51.85
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.48480962024633717,
+      -0.8746197071393957
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "539325c9-b812-5dd8-9bfd-333bf4216fe5",
+    "id": 39707,
+    "name": "PropHunt_HayBox-com_h",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_HayBox",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a16-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1424,
+      962.7,
+      52.12
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.09584575252022391,
+      -0.9953961983671789
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "fff4a560-5146-5a55-9c28-80fc398b978e",
+    "id": 39708,
+    "name": "PropHunt_Gabion-com_h",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Gabion",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a1a-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1401.309,
+      973.241,
+      56.16
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.3090169943749474,
+      0.9510565162951535
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "2750a155-064a-58ef-8f6a-46f5710e35a2",
+    "id": 39709,
+    "name": "PropHunt_Cannonballs-com_h",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Cannonballs",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a1c-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1412.681,
+      989.299,
+      52.22
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.6626200482157375,
+      0.7489557207890021
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "abdfc0dd-c1f0-56de-ac55-3a2cecb8ad74",
+    "id": 39710,
+    "name": "PropHunt_CrateA-com_h",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_CrateA",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a11-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1437.379,
+      973.391,
+      52.14
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.9063077870366499,
+      0.42261826174069944
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "103af591-5027-5a8c-852e-15f8ff012c36",
+    "id": 39711,
+    "name": "PropHunt_CrateE-com_h",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_CrateE",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a12-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1435.59,
+      987.63,
+      51.58
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.9996573249755573,
+      0.02617694830787314
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "f9c7eba8-3b8f-52a3-96b3-4bb4d52979f3",
+    "id": 39712,
+    "name": "PropHunt_Barrel-com_h",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a10-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1457.791,
+      967.951,
+      51.79
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.9271838545667874,
+      -0.37460659341591207
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "c9332a2a-910a-5f1f-9502-568f50a5648b",
+    "id": 39713,
+    "name": "PropHunt_Chair-com_h",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Chair",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a13-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1445.89,
+      943.47,
+      51.91
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.700909264299851,
+      -0.7132504491541815
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "501f7eb9-bf5e-5238-884f-5518459cb315",
+    "id": 39714,
+    "name": "PropHunt_Bucket-com_h",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Bucket",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a14-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1396.129,
+      986.749,
+      52.68
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.3583679495453002,
+      -0.9335804264972017
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "4823e5c4-ee24-566c-a12d-0f3dce781be1",
+    "id": 39715,
+    "name": "PropHunt_Cannon-com_g",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Cannon",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a1b-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1325.471,
+      1077.479,
+      51
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.7933533402912352,
+      0.6087614290087207
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "972bc36d-3395-5590-ba33-9c3d8d9308d4",
+    "id": 39716,
+    "name": "PropHunt_Tree-com_g",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Tree",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a17-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1278.929,
+      1073.599,
+      51.07
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.4383711467890774,
+      0.898794046299167
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "963e458e-d129-573e-9876-fca92c3c314d",
+    "id": 39717,
+    "name": "PropHunt_Bush-com_g",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Bush",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a1d-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1274.109,
+      1112.309,
+      52.46
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.7604059656000309,
+      0.6494480483301837
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "93eed188-d8f3-5347-806a-a253e46ebfe3",
+    "id": 39718,
+    "name": "PropHunt_Sacks-com_g",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Sacks",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a19-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1233.961,
+      1078.879,
+      55.23
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.9563047559630354,
+      0.29237170472273677
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "cf73738f-8117-5c1a-9a0a-40fb0d847228",
+    "id": 39719,
+    "name": "PropHunt_Workbench-com_g",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Workbench",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a15-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1251.781,
+      1112.909,
+      51
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.9935718556765875,
+      -0.11320321376790671
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "cc8b551e-25b2-5eef-9788-a20a36496d80",
+    "id": 39720,
+    "name": "PropHunt_Fence-com_g",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Fence",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a1e-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1281.041,
+      1101.259,
+      57.34
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "8985a7b5-a1e6-513e-a367-01cccdecf715",
+    "id": 39721,
+    "name": "PropHunt_Sack-com_g",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Sack",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a18-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1272.169,
+      1136.429,
+      51.39
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.5948227867513413,
+      -0.8038568606172173
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "3554a0e6-b67b-5022-8236-0410f7a57254",
+    "id": 39722,
+    "name": "PropHunt_HayBox-com_g",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_HayBox",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a16-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1261.819,
+      1102.391,
+      56.95
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.2249510543438652,
+      -0.9743700647852351
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "2ca56d7d-d969-57dc-af7d-381e47fad1a1",
+    "id": 39723,
+    "name": "PropHunt_Gabion-com_g",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Gabion",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a1a-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1260.819,
+      1080.681,
+      51
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.18223552549214747,
+      0.9832549075639546
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "b2396474-c4a8-5726-971e-7a0f74f45da0",
+    "id": 39724,
+    "name": "PropHunt_Cannonballs-com_g",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Cannonballs",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a1c-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1291.109,
+      1075.811,
+      51.07
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.5591929034707469,
+      0.8290375725550417
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "e16df3ee-6e37-564a-82a8-d0c683a8cd2d",
+    "id": 39725,
+    "name": "PropHunt_CrateA-com_g",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_CrateA",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a11-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1324.91,
+      1113.21,
+      55.48
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.8433914458128856,
+      0.5372996083468239
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "3b9fda1b-a5a2-5f49-9b9b-7bad9666ae8c",
+    "id": 39726,
+    "name": "PropHunt_CrateE-com_g",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_CrateE",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a12-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1253.59,
+      1133.93,
+      49.26
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.9876883405951378,
+      0.15643446504023092
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "48f22d85-1686-5462-b999-128306e34137",
+    "id": 39727,
+    "name": "PropHunt_Barrel-com_g",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a10-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1296.039,
+      1132.201,
+      50.88
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.9681476403781077,
+      -0.2503800040544414
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "51e189d9-199b-54ef-9ba1-3842e540c5d6",
+    "id": 39728,
+    "name": "PropHunt_Chair-com_g",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Chair",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a13-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1273.571,
+      1123.049,
+      51
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.788010753606722,
+      -0.6156614753256583
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "76ece848-23b0-5ee4-a0e4-847762eadb2b",
+    "id": 39729,
+    "name": "PropHunt_Bucket-com_g",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Bucket",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a14-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1250.33,
+      1102.34,
+      51.01
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.4771587602596086,
+      -0.8788171126619653
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "63f51d6d-1f66-503a-a6f2-c11445354ff4",
+    "id": 39730,
+    "name": "PropHunt_Cannon-poi_a",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Cannon",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a1b-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1083.72,
+      1209.34,
+      50.1
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.8660254037844386,
+      0.5000000000000001
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "a1d6c847-797d-5892-87a7-9c65c1400d22",
+    "id": 39731,
+    "name": "PropHunt_Tree-poi_a",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Tree",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a17-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      995.469,
+      1298.739,
+      51.92
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.31730465640509214,
+      0.9483236552061993
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "8c05ea2c-3e84-51ca-ba6f-31ec2519b870",
+    "id": 39732,
+    "name": "PropHunt_Bush-poi_a",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Bush",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a1d-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1039.15,
+      1294.87,
+      52.03
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.6691306063588582,
+      0.7431448254773942
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "ea34d3fa-9099-519f-a9bc-aece9cd3cb65",
+    "id": 39733,
+    "name": "PropHunt_Sacks-poi_a",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Sacks",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a19-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      995.54,
+      1277.79,
+      53.24
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.9099612708765432,
+      0.41469324265623914
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "d2f28c34-6c52-5ddc-8fd2-2178060e7158",
+    "id": 39734,
+    "name": "PropHunt_Workbench-poi_a",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Workbench",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a15-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1058.951,
+      1226.139,
+      57.39
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.9998476951563913,
+      0.0174524064372836
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "6ab9e5dc-3f30-51c8-bfd6-40d77117d718",
+    "id": 39735,
+    "name": "PropHunt_Fence-poi_a",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Fence",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a1e-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      990.26,
+      1265.98,
+      57.24
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.7071067811865476,
+      -0.7071067811865475
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "a1d69698-f144-5ff7-8b30-2be7f5b6a541",
+    "id": 39736,
+    "name": "PropHunt_Sack-poi_a",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Sack",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a18-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      985.119,
+      1230.541,
+      52
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.6946583704589971,
+      -0.7193398003386513
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "2380401e-144e-5bc4-92fe-b158eee01871",
+    "id": 39737,
+    "name": "PropHunt_HayBox-poi_a",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_HayBox",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a16-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      973.369,
+      1302.529,
+      62.31
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.35020738125946754,
+      -0.9366721892483976
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "7e7e47c1-078b-5be0-be7c-967cc287310b",
+    "id": 39738,
+    "name": "PropHunt_Gabion-poi_a",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Gabion",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a1a-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1059.06,
+      1191.76,
+      52.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.052335956242943835,
+      0.9986295347545738
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "ff6940d3-de78-56c4-b8ad-db3659025b64",
+    "id": 39739,
+    "name": "PropHunt_Cannonballs-poi_a",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Cannonballs",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a1c-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      953.04,
+      1231.23,
+      51.92
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.44619781310980877,
+      0.8949343616020251
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "9fffa0d7-c154-5546-aea7-a4f3f9621a2f",
+    "id": 39740,
+    "name": "PropHunt_CrateA-poi_a",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_CrateA",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a11-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1041.66,
+      1241.94,
+      53.32
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.766044443118978,
+      0.6427876096865394
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "5caedda5-43b8-5289-a209-a65b1c823011",
+    "id": 39741,
+    "name": "PropHunt_CrateE-poi_a",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_CrateE",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a12-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1055.549,
+      1238.639,
+      53.32
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.958819734868193,
+      0.28401534470392276
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "f94b1cb3-641c-5270-ac18-f725f189a27e",
+    "id": 39742,
+    "name": "PropHunt_Barrel-poi_a",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a10-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1010.17,
+      1197.91,
+      51.82
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.9925461516413221,
+      -0.12186934340514737
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "5648baaa-3502-53e8-862d-53da6fa3809f",
+    "id": 39743,
+    "name": "PropHunt_Chair-poi_a",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Chair",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a13-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      1020.469,
+      1294.489,
+      52.48
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.8616291604415257,
+      -0.5075383629607043
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "guid": "d64eabe4-6d96-5dc0-a4d4-cca6c9e03334",
+    "id": 39744,
+    "name": "PropHunt_Bucket-poi_a",
+    "layer": "",
+    "archetype": "",
+    "archetypeGuid": "",
+    "class": "PropHunt_Prop_Bucket",
+    "classGuid": "5e1f0a22-7b3c-4d9e-8a14-000000000002",
+    "copyOf": "",
+    "transform": {
+     "pos": [
+      996.04,
+      1220.92,
+      52
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      -0.5877852522924732,
+      -0.8090169943749473
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ]
+ },
+ "brushes": {
+  "edited": [],
+  "added": []
+ },
+ "editor": {
+  "hidden": [],
+  "locked": [],
+  "hiddenLayers": [],
+  "hiddenClasses": []
+ }
+}

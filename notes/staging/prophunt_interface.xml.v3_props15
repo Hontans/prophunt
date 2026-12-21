@@ -1,0 +1,234 @@
+<schematyc version="104" guid="5e1f0a22-7b3c-4d9e-8b00-000000000001">
+ <includes />
+ <groups />
+ <enumerations />
+ <structures />
+ <signals />
+ <component_interfaces />
+ <component_interface_implementations />
+ <component_interface_dependencies />
+ <function_declarations />
+ <abstract_interfaces>
+  <abstract_interface>
+   <elementType value="AbstractInterface"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <scope_guid value=""/>
+   <name value="PropHuntShape"/>
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value="Prop hunt : devenir un objet"/>
+   </userDocumentation>
+  </abstract_interface>
+ </abstract_interfaces>
+ <abstract_interface_functions>
+  <abstract_interface_function>
+   <elementType value="AbstractInterfaceFunction"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-000000000010"/>
+   <scope_guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <name value="Become_barrel"/>
+   <inputs />
+   <outputs />
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value=""/>
+   </userDocumentation>
+  </abstract_interface_function>
+  <abstract_interface_function>
+   <elementType value="AbstractInterfaceFunction"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-000000000011"/>
+   <scope_guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <name value="Become_crate_a"/>
+   <inputs />
+   <outputs />
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value=""/>
+   </userDocumentation>
+  </abstract_interface_function>
+  <abstract_interface_function>
+   <elementType value="AbstractInterfaceFunction"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-000000000012"/>
+   <scope_guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <name value="Become_crate_e"/>
+   <inputs />
+   <outputs />
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value=""/>
+   </userDocumentation>
+  </abstract_interface_function>
+  <abstract_interface_function>
+   <elementType value="AbstractInterfaceFunction"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-000000000013"/>
+   <scope_guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <name value="Become_chair"/>
+   <inputs />
+   <outputs />
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value=""/>
+   </userDocumentation>
+  </abstract_interface_function>
+  <abstract_interface_function>
+   <elementType value="AbstractInterfaceFunction"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-000000000014"/>
+   <scope_guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <name value="Become_bucket"/>
+   <inputs />
+   <outputs />
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value=""/>
+   </userDocumentation>
+  </abstract_interface_function>
+  <abstract_interface_function>
+   <elementType value="AbstractInterfaceFunction"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-000000000015"/>
+   <scope_guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <name value="Become_workbench"/>
+   <inputs />
+   <outputs />
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value=""/>
+   </userDocumentation>
+  </abstract_interface_function>
+  <abstract_interface_function>
+   <elementType value="AbstractInterfaceFunction"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-000000000016"/>
+   <scope_guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <name value="Become_haybox"/>
+   <inputs />
+   <outputs />
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value=""/>
+   </userDocumentation>
+  </abstract_interface_function>
+  <abstract_interface_function>
+   <elementType value="AbstractInterfaceFunction"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-000000000017"/>
+   <scope_guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <name value="Become_tree"/>
+   <inputs />
+   <outputs />
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value=""/>
+   </userDocumentation>
+  </abstract_interface_function>
+  <abstract_interface_function>
+   <elementType value="AbstractInterfaceFunction"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-000000000018"/>
+   <scope_guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <name value="Become_sack"/>
+   <inputs />
+   <outputs />
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value=""/>
+   </userDocumentation>
+  </abstract_interface_function>
+  <abstract_interface_function>
+   <elementType value="AbstractInterfaceFunction"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-000000000019"/>
+   <scope_guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <name value="Become_sacks"/>
+   <inputs />
+   <outputs />
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value=""/>
+   </userDocumentation>
+  </abstract_interface_function>
+  <abstract_interface_function>
+   <elementType value="AbstractInterfaceFunction"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-00000000001a"/>
+   <scope_guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <name value="Become_gabion"/>
+   <inputs />
+   <outputs />
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value=""/>
+   </userDocumentation>
+  </abstract_interface_function>
+  <abstract_interface_function>
+   <elementType value="AbstractInterfaceFunction"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-00000000001b"/>
+   <scope_guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <name value="Become_cannon"/>
+   <inputs />
+   <outputs />
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value=""/>
+   </userDocumentation>
+  </abstract_interface_function>
+  <abstract_interface_function>
+   <elementType value="AbstractInterfaceFunction"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-00000000001c"/>
+   <scope_guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <name value="Become_cannonballs"/>
+   <inputs />
+   <outputs />
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value=""/>
+   </userDocumentation>
+  </abstract_interface_function>
+  <abstract_interface_function>
+   <elementType value="AbstractInterfaceFunction"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-00000000001d"/>
+   <scope_guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <name value="Become_bush"/>
+   <inputs />
+   <outputs />
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value=""/>
+   </userDocumentation>
+  </abstract_interface_function>
+  <abstract_interface_function>
+   <elementType value="AbstractInterfaceFunction"/>
+   <extensions />
+   <guid value="5e1f0a22-7b3c-4d9e-8b00-00000000001e"/>
+   <scope_guid value="5e1f0a22-7b3c-4d9e-8b00-000000000002"/>
+   <name value="Become_fence"/>
+   <inputs />
+   <outputs />
+   <userDocumentation>
+    <author value="prophunt"/>
+    <description value=""/>
+   </userDocumentation>
+  </abstract_interface_function>
+ </abstract_interface_functions>
+ <abstract_interface_tasks />
+ <schemas />
+ <schema_bases />
+ <state_machines />
+ <states />
+ <variables />
+ <properties />
+ <containers />
+ <timers />
+ <abstract_interface_implementations />
+ <component_instances />
+ <action_instances />
+ <graphs />
+</schematyc>

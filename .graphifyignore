@@ -1,0 +1,5 @@
+launcher/
+notes/backups/
+notes/staging/
+notes/consoledump.json
+*.v[0-9]*_*

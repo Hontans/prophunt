@@ -1,0 +1,20 @@
+# liste blanche : jamais les fichiers du jeu / du sandbox (hunters.xml, binaires)
+*
+!*/
+!.gitignore
+!.graphifyignore
+!CLAUDE.md
+!lancer_pose_objets.bat
+!notes/PLAN_prophunt.md
+!notes/staging/levels/*.json
+!notes/staging/elements/*.xml
+!notes/staging/prophunt_prop.xml.v21_glow_bright
+!notes/staging/prophunt_interface.xml.v3_props15
+!tools/**/*.py
+!tools/**/*.js
+!tools/**/*.md
+!graphify-out/graph.json
+!graphify-out/GRAPH_REPORT.md
+launcher/
+notes/backups/
+__pycache__/
