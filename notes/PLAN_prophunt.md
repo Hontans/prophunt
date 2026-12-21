@@ -176,3 +176,9 @@ EN SERVICE (test) `hunters.xml.step13_msg_test10s` = step12(step11c, 10, nodraw)
 - LIMITE vérifiée : `levelprobe move` sur le serveur n'est PAS répliqué aux joueurs déjà connectés (seau déplacé côté serveur, inchangé chez AEzy). Ceux qui entrent APRÈS la pose ont les bonnes positions (15/15 chez AEzy). Un joueur présent avant doit se reconnecter.
 - Piste : donner l'objet puis `levelprobe respawn <entité> <fichier élément>` avec la bonne position (nouveau spawn, donc répliqué). À tester hors partie.
 - RÉSOLU (19 h 12) : `give` puis `levelprobe respawn <id> <élément.xml> nolinks` recrée l'objet au bon endroit, répliqué aux joueurs déjà connectés (35/35 identiques serveur / client AEzy). `placer.js` corrigé dans ce sens (ancien : `placer.js.v2_give_move`) ; le placer lancé à 19 h 07 par l'autre fil tourne encore avec l'ancien code, à relancer. Pour réparer des objets déjà posés par `move` : `node rebind_props.js <pid serveur>`.
+
+## 21/12 23 h 55 : step14g, objet caché pour soi et tissu rouge (vérifié par captures, en ligne, 1 joueur)
+- Son propre objet restait visible : le signal ViewOn arrivait au client avant le « montrer » recopié du serveur. Machine serveur `Server_PropView` (3800) : renvoie ViewOn après 0,25 s puis chaque seconde ; `Local_PropView` alterne Mine / Mine2 et recache.
+- Rouge : les tissus simulés du skin (ex. Death Angel) affichent `collision_proxy_players`. Remplacé par `%ENGINE%/EngineAssets/Materials/lens_optics`, qui cache corps et tissu.
+- Reste : le pendentif de l'arme se voit encore en 1re personne ; vue d'un 2e joueur à confirmer.
+- `test_body_*.py` : scripts d'essai, pas pour le jeu. Après une connexion au serveur, le jeu offline garde les fichiers du serveur : `menu mods restart` avant de tester un hunters.xml local.

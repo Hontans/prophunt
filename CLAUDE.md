@@ -3,7 +3,7 @@
 Réponses en français, quelques lignes. Lire seulement le nécessaire : `graphify query "<question>"` ou `graphify section "<titre>"` avant d'ouvrir un fichier. Ne jamais lire un hunters.xml en entier (8,7 Mo).
 
 ## État (21/12/2026)
-- En service : `launcher/sandbox_install/editor/libs/schematyc/docs/entities/schemas/hunters/hunters.xml` = `notes/staging/hunters.xml.step14e_viewon_after_shape` (lueur Dark Sight, en cours de réglage).
+- En service : `launcher/sandbox_install/editor/libs/schematyc/docs/entities/schemas/hunters/hunters.xml` = `notes/staging/hunters.xml.step14g_rehide_and_cloth` (repli : step14e_viewon_after_shape).
 - Props : `prophunt_prop.xml.v21_glow_bright`, interface `v3_props15` (15 objets).
 - Objets dans la map : `editor/levels/civilwar/level_edits.json` (offline seulement). Serveur dédié : `node tools/patches/placer.js <pid> civilwar` ou `lancer_pose_objets.bat`.
 - Journal complet : `notes/PLAN_prophunt.md`.
