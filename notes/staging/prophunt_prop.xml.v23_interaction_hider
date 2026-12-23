@@ -1157,7 +1157,7 @@
    <scope_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000061" />
    <name value="On" />
    <partnerGUID value="" />
-  </state></states>
+  </state><state><elementType value="State" /><extensions /><guid value="5e1f0a22-7b3c-4d9e-8a10-000000000085" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000061" /><name value="Blocked" /><partnerGUID value="" /></state><state><elementType value="State" /><extensions /><guid value="5e1f0a22-7b3c-4d9e-8a11-000000000085" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000061" /><name value="Blocked" /><partnerGUID value="" /></state><state><elementType value="State" /><extensions /><guid value="5e1f0a22-7b3c-4d9e-8a12-000000000085" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000061" /><name value="Blocked" /><partnerGUID value="" /></state><state><elementType value="State" /><extensions /><guid value="5e1f0a22-7b3c-4d9e-8a13-000000000085" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000061" /><name value="Blocked" /><partnerGUID value="" /></state><state><elementType value="State" /><extensions /><guid value="5e1f0a22-7b3c-4d9e-8a14-000000000085" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000061" /><name value="Blocked" /><partnerGUID value="" /></state><state><elementType value="State" /><extensions /><guid value="5e1f0a22-7b3c-4d9e-8a15-000000000085" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000061" /><name value="Blocked" /><partnerGUID value="" /></state><state><elementType value="State" /><extensions /><guid value="5e1f0a22-7b3c-4d9e-8a16-000000000085" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000061" /><name value="Blocked" /><partnerGUID value="" /></state><state><elementType value="State" /><extensions /><guid value="5e1f0a22-7b3c-4d9e-8a17-000000000085" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000061" /><name value="Blocked" /><partnerGUID value="" /></state><state><elementType value="State" /><extensions /><guid value="5e1f0a22-7b3c-4d9e-8a18-000000000085" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000061" /><name value="Blocked" /><partnerGUID value="" /></state><state><elementType value="State" /><extensions /><guid value="5e1f0a22-7b3c-4d9e-8a19-000000000085" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000061" /><name value="Blocked" /><partnerGUID value="" /></state><state><elementType value="State" /><extensions /><guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000085" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000061" /><name value="Blocked" /><partnerGUID value="" /></state><state><elementType value="State" /><extensions /><guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000085" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000061" /><name value="Blocked" /><partnerGUID value="" /></state><state><elementType value="State" /><extensions /><guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000085" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000061" /><name value="Blocked" /><partnerGUID value="" /></state><state><elementType value="State" /><extensions /><guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000085" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000061" /><name value="Blocked" /><partnerGUID value="" /></state><state><elementType value="State" /><extensions /><guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000085" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000061" /><name value="Blocked" /><partnerGUID value="" /></state></states>
  <variables />
  <properties />
  <containers />
@@ -1287,10 +1287,12 @@
        <Element value="0.5" />
        <Element value="1" />
       </debugTextColor>
-      <optionalCondition>
-       <enabled value="false" />
-      </optionalCondition>
-     </Element>
+      <optionalCondition><enabled value="true" /><value><type value="interactionSelector" /><data>
+<condition><type value="equipmentCondition" /><data><ignoreOnServer value="false" /><neededItem><className><guid value="" /><name value="2tToolDistractionWT0006Decoys" /></className></neededItem></data></condition>
+<ignoreOnServer value="false" />
+<trueAction><enabled value="false" /></trueAction>
+<falseAction><enabled value="true" /><value><type value="hardFailAction" /><data /></value></falseAction>
+</data></value></optionalCondition></Element>
         </interactionPoints>
    </properties>
    <elementType value="ComponentInstance" />
@@ -1419,10 +1421,12 @@
        <Element value="0.5" />
        <Element value="1" />
       </debugTextColor>
-      <optionalCondition>
-       <enabled value="false" />
-      </optionalCondition>
-     </Element>
+      <optionalCondition><enabled value="true" /><value><type value="interactionSelector" /><data>
+<condition><type value="equipmentCondition" /><data><ignoreOnServer value="false" /><neededItem><className><guid value="" /><name value="2tToolDistractionWT0006Decoys" /></className></neededItem></data></condition>
+<ignoreOnServer value="false" />
+<trueAction><enabled value="false" /></trueAction>
+<falseAction><enabled value="true" /><value><type value="hardFailAction" /><data /></value></falseAction>
+</data></value></optionalCondition></Element>
         </interactionPoints>
    </properties>
    <elementType value="ComponentInstance" />
@@ -1551,10 +1555,12 @@
        <Element value="0.5" />
        <Element value="1" />
       </debugTextColor>
-      <optionalCondition>
-       <enabled value="false" />
-      </optionalCondition>
-     </Element>
+      <optionalCondition><enabled value="true" /><value><type value="interactionSelector" /><data>
+<condition><type value="equipmentCondition" /><data><ignoreOnServer value="false" /><neededItem><className><guid value="" /><name value="2tToolDistractionWT0006Decoys" /></className></neededItem></data></condition>
+<ignoreOnServer value="false" />
+<trueAction><enabled value="false" /></trueAction>
+<falseAction><enabled value="true" /><value><type value="hardFailAction" /><data /></value></falseAction>
+</data></value></optionalCondition></Element>
         </interactionPoints>
    </properties>
    <elementType value="ComponentInstance" />
@@ -1683,10 +1689,12 @@
        <Element value="0.5" />
        <Element value="1" />
       </debugTextColor>
-      <optionalCondition>
-       <enabled value="false" />
-      </optionalCondition>
-     </Element>
+      <optionalCondition><enabled value="true" /><value><type value="interactionSelector" /><data>
+<condition><type value="equipmentCondition" /><data><ignoreOnServer value="false" /><neededItem><className><guid value="" /><name value="2tToolDistractionWT0006Decoys" /></className></neededItem></data></condition>
+<ignoreOnServer value="false" />
+<trueAction><enabled value="false" /></trueAction>
+<falseAction><enabled value="true" /><value><type value="hardFailAction" /><data /></value></falseAction>
+</data></value></optionalCondition></Element>
         </interactionPoints>
    </properties>
    <elementType value="ComponentInstance" />
@@ -1815,10 +1823,12 @@
        <Element value="0.5" />
        <Element value="1" />
       </debugTextColor>
-      <optionalCondition>
-       <enabled value="false" />
-      </optionalCondition>
-     </Element>
+      <optionalCondition><enabled value="true" /><value><type value="interactionSelector" /><data>
+<condition><type value="equipmentCondition" /><data><ignoreOnServer value="false" /><neededItem><className><guid value="" /><name value="2tToolDistractionWT0006Decoys" /></className></neededItem></data></condition>
+<ignoreOnServer value="false" />
+<trueAction><enabled value="false" /></trueAction>
+<falseAction><enabled value="true" /><value><type value="hardFailAction" /><data /></value></falseAction>
+</data></value></optionalCondition></Element>
         </interactionPoints>
    </properties>
    <elementType value="ComponentInstance" />
@@ -1947,10 +1957,12 @@
        <Element value="0.5" />
        <Element value="1" />
       </debugTextColor>
-      <optionalCondition>
-       <enabled value="false" />
-      </optionalCondition>
-     </Element>
+      <optionalCondition><enabled value="true" /><value><type value="interactionSelector" /><data>
+<condition><type value="equipmentCondition" /><data><ignoreOnServer value="false" /><neededItem><className><guid value="" /><name value="2tToolDistractionWT0006Decoys" /></className></neededItem></data></condition>
+<ignoreOnServer value="false" />
+<trueAction><enabled value="false" /></trueAction>
+<falseAction><enabled value="true" /><value><type value="hardFailAction" /><data /></value></falseAction>
+</data></value></optionalCondition></Element>
         </interactionPoints>
    </properties>
    <elementType value="ComponentInstance" />
@@ -2079,10 +2091,12 @@
        <Element value="0.5" />
        <Element value="1" />
       </debugTextColor>
-      <optionalCondition>
-       <enabled value="false" />
-      </optionalCondition>
-     </Element>
+      <optionalCondition><enabled value="true" /><value><type value="interactionSelector" /><data>
+<condition><type value="equipmentCondition" /><data><ignoreOnServer value="false" /><neededItem><className><guid value="" /><name value="2tToolDistractionWT0006Decoys" /></className></neededItem></data></condition>
+<ignoreOnServer value="false" />
+<trueAction><enabled value="false" /></trueAction>
+<falseAction><enabled value="true" /><value><type value="hardFailAction" /><data /></value></falseAction>
+</data></value></optionalCondition></Element>
         </interactionPoints>
    </properties>
    <elementType value="ComponentInstance" />
@@ -2211,10 +2225,12 @@
        <Element value="0.5" />
        <Element value="1" />
       </debugTextColor>
-      <optionalCondition>
-       <enabled value="false" />
-      </optionalCondition>
-     </Element>
+      <optionalCondition><enabled value="true" /><value><type value="interactionSelector" /><data>
+<condition><type value="equipmentCondition" /><data><ignoreOnServer value="false" /><neededItem><className><guid value="" /><name value="2tToolDistractionWT0006Decoys" /></className></neededItem></data></condition>
+<ignoreOnServer value="false" />
+<trueAction><enabled value="false" /></trueAction>
+<falseAction><enabled value="true" /><value><type value="hardFailAction" /><data /></value></falseAction>
+</data></value></optionalCondition></Element>
         </interactionPoints>
    </properties>
    <elementType value="ComponentInstance" />
@@ -2343,10 +2359,12 @@
        <Element value="0.5" />
        <Element value="1" />
       </debugTextColor>
-      <optionalCondition>
-       <enabled value="false" />
-      </optionalCondition>
-     </Element>
+      <optionalCondition><enabled value="true" /><value><type value="interactionSelector" /><data>
+<condition><type value="equipmentCondition" /><data><ignoreOnServer value="false" /><neededItem><className><guid value="" /><name value="2tToolDistractionWT0006Decoys" /></className></neededItem></data></condition>
+<ignoreOnServer value="false" />
+<trueAction><enabled value="false" /></trueAction>
+<falseAction><enabled value="true" /><value><type value="hardFailAction" /><data /></value></falseAction>
+</data></value></optionalCondition></Element>
         </interactionPoints>
    </properties>
    <elementType value="ComponentInstance" />
@@ -2475,10 +2493,12 @@
        <Element value="0.5" />
        <Element value="1" />
       </debugTextColor>
-      <optionalCondition>
-       <enabled value="false" />
-      </optionalCondition>
-     </Element>
+      <optionalCondition><enabled value="true" /><value><type value="interactionSelector" /><data>
+<condition><type value="equipmentCondition" /><data><ignoreOnServer value="false" /><neededItem><className><guid value="" /><name value="2tToolDistractionWT0006Decoys" /></className></neededItem></data></condition>
+<ignoreOnServer value="false" />
+<trueAction><enabled value="false" /></trueAction>
+<falseAction><enabled value="true" /><value><type value="hardFailAction" /><data /></value></falseAction>
+</data></value></optionalCondition></Element>
         </interactionPoints>
    </properties>
    <elementType value="ComponentInstance" />
@@ -2607,10 +2627,12 @@
        <Element value="0.5" />
        <Element value="1" />
       </debugTextColor>
-      <optionalCondition>
-       <enabled value="false" />
-      </optionalCondition>
-     </Element>
+      <optionalCondition><enabled value="true" /><value><type value="interactionSelector" /><data>
+<condition><type value="equipmentCondition" /><data><ignoreOnServer value="false" /><neededItem><className><guid value="" /><name value="2tToolDistractionWT0006Decoys" /></className></neededItem></data></condition>
+<ignoreOnServer value="false" />
+<trueAction><enabled value="false" /></trueAction>
+<falseAction><enabled value="true" /><value><type value="hardFailAction" /><data /></value></falseAction>
+</data></value></optionalCondition></Element>
         </interactionPoints>
    </properties>
    <elementType value="ComponentInstance" />
@@ -2739,10 +2761,12 @@
        <Element value="0.5" />
        <Element value="1" />
       </debugTextColor>
-      <optionalCondition>
-       <enabled value="false" />
-      </optionalCondition>
-     </Element>
+      <optionalCondition><enabled value="true" /><value><type value="interactionSelector" /><data>
+<condition><type value="equipmentCondition" /><data><ignoreOnServer value="false" /><neededItem><className><guid value="" /><name value="2tToolDistractionWT0006Decoys" /></className></neededItem></data></condition>
+<ignoreOnServer value="false" />
+<trueAction><enabled value="false" /></trueAction>
+<falseAction><enabled value="true" /><value><type value="hardFailAction" /><data /></value></falseAction>
+</data></value></optionalCondition></Element>
         </interactionPoints>
    </properties>
    <elementType value="ComponentInstance" />
@@ -2871,10 +2895,12 @@
        <Element value="0.5" />
        <Element value="1" />
       </debugTextColor>
-      <optionalCondition>
-       <enabled value="false" />
-      </optionalCondition>
-     </Element>
+      <optionalCondition><enabled value="true" /><value><type value="interactionSelector" /><data>
+<condition><type value="equipmentCondition" /><data><ignoreOnServer value="false" /><neededItem><className><guid value="" /><name value="2tToolDistractionWT0006Decoys" /></className></neededItem></data></condition>
+<ignoreOnServer value="false" />
+<trueAction><enabled value="false" /></trueAction>
+<falseAction><enabled value="true" /><value><type value="hardFailAction" /><data /></value></falseAction>
+</data></value></optionalCondition></Element>
         </interactionPoints>
    </properties>
    <elementType value="ComponentInstance" />
@@ -3003,10 +3029,12 @@
        <Element value="0.5" />
        <Element value="1" />
       </debugTextColor>
-      <optionalCondition>
-       <enabled value="false" />
-      </optionalCondition>
-     </Element>
+      <optionalCondition><enabled value="true" /><value><type value="interactionSelector" /><data>
+<condition><type value="equipmentCondition" /><data><ignoreOnServer value="false" /><neededItem><className><guid value="" /><name value="2tToolDistractionWT0006Decoys" /></className></neededItem></data></condition>
+<ignoreOnServer value="false" />
+<trueAction><enabled value="false" /></trueAction>
+<falseAction><enabled value="true" /><value><type value="hardFailAction" /><data /></value></falseAction>
+</data></value></optionalCondition></Element>
         </interactionPoints>
    </properties>
    <elementType value="ComponentInstance" />
@@ -3135,10 +3163,12 @@
        <Element value="0.5" />
        <Element value="1" />
       </debugTextColor>
-      <optionalCondition>
-       <enabled value="false" />
-      </optionalCondition>
-     </Element>
+      <optionalCondition><enabled value="true" /><value><type value="interactionSelector" /><data>
+<condition><type value="equipmentCondition" /><data><ignoreOnServer value="false" /><neededItem><className><guid value="" /><name value="2tToolDistractionWT0006Decoys" /></className></neededItem></data></condition>
+<ignoreOnServer value="false" />
+<trueAction><enabled value="false" /></trueAction>
+<falseAction><enabled value="true" /><value><type value="hardFailAction" /><data /></value></falseAction>
+</data></value></optionalCondition></Element>
         </interactionPoints>
    </properties>
    <elementType value="ComponentInstance" />
@@ -3835,12 +3865,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a10-000000000088" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000015" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000016" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000088" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -3873,7 +3903,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000024" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000015" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000088" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000088" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000016" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000088" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000024" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -3963,12 +3993,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a10-000000000089" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000019" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-00000000001a" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000089" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -4001,7 +4031,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-00000000001c" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000019" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000089" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000089" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-00000000001a" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000089" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-00000000001c" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -4148,12 +4178,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a11-000000000088" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000015" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000016" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000088" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -4186,7 +4216,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000024" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000015" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000088" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000088" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000016" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000088" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000024" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -4276,12 +4306,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a11-000000000089" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000019" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-00000000001a" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000089" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -4314,7 +4344,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-00000000001c" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000019" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000089" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000089" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-00000000001a" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000089" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-00000000001c" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -4461,12 +4491,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a12-000000000088" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000015" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000016" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000088" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -4499,7 +4529,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000024" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000015" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000088" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000088" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000016" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000088" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000024" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -4589,12 +4619,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a12-000000000089" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000019" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-00000000001a" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000089" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -4627,7 +4657,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-00000000001c" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000019" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000089" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000089" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-00000000001a" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000089" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-00000000001c" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -4774,12 +4804,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a13-000000000088" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000015" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000016" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000088" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -4812,7 +4842,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000024" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000015" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000088" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000088" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000016" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000088" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000024" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -4902,12 +4932,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a13-000000000089" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000019" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-00000000001a" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000089" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -4940,7 +4970,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-00000000001c" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000019" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000089" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000089" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-00000000001a" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000089" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-00000000001c" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -5087,12 +5117,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a14-000000000088" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000015" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000016" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000088" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -5125,7 +5155,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000024" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000015" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000088" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000088" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000016" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000088" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000024" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -5215,12 +5245,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a14-000000000089" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000019" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-00000000001a" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000089" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -5253,7 +5283,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-00000000001c" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000019" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000089" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000089" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-00000000001a" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000089" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-00000000001c" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -5400,12 +5430,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a15-000000000088" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000015" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000016" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000088" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -5438,7 +5468,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000024" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000015" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000088" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000088" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000016" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000088" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000024" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -5528,12 +5558,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a15-000000000089" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000019" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-00000000001a" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000089" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -5566,7 +5596,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-00000000001c" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000019" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000089" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000089" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-00000000001a" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000089" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-00000000001c" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -5713,12 +5743,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a16-000000000088" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000015" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000016" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000088" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -5751,7 +5781,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000024" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000015" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000088" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000088" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000016" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000088" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000024" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -5841,12 +5871,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a16-000000000089" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000019" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-00000000001a" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000089" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -5879,7 +5909,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-00000000001c" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000019" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000089" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000089" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-00000000001a" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000089" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-00000000001c" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -6026,12 +6056,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a17-000000000088" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000015" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000016" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000088" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -6064,7 +6094,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000024" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000015" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000088" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000088" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000016" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000088" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000024" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -6154,12 +6184,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a17-000000000089" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000019" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-00000000001a" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000089" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -6192,7 +6222,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-00000000001c" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000019" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000089" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000089" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-00000000001a" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000089" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-00000000001c" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -6339,12 +6369,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a18-000000000088" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000015" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000016" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000088" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -6377,7 +6407,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000024" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000015" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000088" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000088" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000016" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000088" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000024" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -6467,12 +6497,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a18-000000000089" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000019" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-00000000001a" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000089" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -6505,7 +6535,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-00000000001c" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000019" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000089" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000089" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-00000000001a" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000089" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-00000000001c" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -6652,12 +6682,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a19-000000000088" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000015" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000016" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000088" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -6690,7 +6720,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000024" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000015" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000088" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000088" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000016" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000088" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000024" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -6780,12 +6810,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a19-000000000089" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000019" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-00000000001a" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000089" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -6818,7 +6848,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-00000000001c" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000019" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000089" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000089" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-00000000001a" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000089" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-00000000001c" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -6965,12 +6995,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000088" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000015" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000016" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000088" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -7003,7 +7033,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000024" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000015" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000088" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000088" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000016" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000088" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000024" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -7093,12 +7123,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000089" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000019" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-00000000001a" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000089" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -7131,7 +7161,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-00000000001c" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000019" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000089" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000089" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-00000000001a" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000089" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-00000000001c" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -7278,12 +7308,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000088" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000015" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000016" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000088" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -7316,7 +7346,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000024" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000015" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000088" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000088" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000016" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000088" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000024" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -7406,12 +7436,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000089" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000019" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-00000000001a" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000089" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -7444,7 +7474,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-00000000001c" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000019" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000089" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000089" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-00000000001a" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000089" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-00000000001c" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -7591,12 +7621,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000088" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000015" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000016" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000088" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -7629,7 +7659,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000024" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000015" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000088" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000088" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000016" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000088" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000024" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -7719,12 +7749,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000089" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000019" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-00000000001a" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000089" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -7757,7 +7787,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-00000000001c" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000019" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000089" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000089" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-00000000001a" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000089" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-00000000001c" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -7904,12 +7934,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000088" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000015" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000016" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000088" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -7942,7 +7972,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000024" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000015" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000088" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000088" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000016" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000088" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000024" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -8032,12 +8062,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000089" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000019" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-00000000001a" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000089" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -8070,7 +8100,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-00000000001c" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000019" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000089" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000089" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-00000000001a" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000089" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-00000000001c" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -8217,12 +8247,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000088" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000015" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000016" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000088" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -8255,7 +8285,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000024" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000015" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000088" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000088" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000016" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000088" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000024" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -8345,12 +8375,12 @@
        <Result value="success" />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000089" /><type value="call condition" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="100" /><Element value="100" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><conditionType value="EnvGlobal" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000019" />
       <src_output_name value="Out" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-00000000001a" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000089" />
       <dst_input_name value="In" />
      </Element>
      <Element>
@@ -8383,7 +8413,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-00000000001c" />
       <dst_input_name value="Interaction" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000019" /><src_output_name value="InteractingEntityId" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000089" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000089" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-00000000001a" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000089" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-00000000001c" /><dst_input_name value="In" /></Element></links>
    </detail>
   </Element>
   <Element>
@@ -8559,7 +8589,7 @@
        <stateOutputs />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a10-000000000086" /><type value="call condition" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000080" /><pos><Element value="300" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /><conditionType value="Script" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a10-000000000087" /><type value="state" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000085" /><pos><Element value="450" /><Element value="150" /></pos></header><detail><nodeName value="Blocked" /><debugLabel value="" /><stateOutputs><Element><name value="DarkVisionActive" /><guid value="8c09272f-b391-4d4e-99bd-b19ff10628e9" /></Element></stateOutputs></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000069" />
@@ -8570,8 +8600,8 @@
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-00000000006a" />
       <src_output_name value="DarkVisionActive" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-00000000006b" />
-      <dst_input_name value="Select" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000086" />
+      <dst_input_name value="In" />
      </Element>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-00000000006b" />
@@ -8579,7 +8609,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-00000000006c" />
       <dst_input_name value="Select" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000086" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-00000000006b" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000086" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000087" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000087" /><src_output_name value="DarkVisionActive" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-00000000006c" /><dst_input_name value="Select" /></Element></links>
    </detail>
   </Element><Element>
    <header>
@@ -8697,7 +8727,7 @@
        <stateOutputs />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a11-000000000086" /><type value="call condition" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000080" /><pos><Element value="300" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /><conditionType value="Script" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a11-000000000087" /><type value="state" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000085" /><pos><Element value="450" /><Element value="150" /></pos></header><detail><nodeName value="Blocked" /><debugLabel value="" /><stateOutputs><Element><name value="DarkVisionActive" /><guid value="8c09272f-b391-4d4e-99bd-b19ff10628e9" /></Element></stateOutputs></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000069" />
@@ -8708,8 +8738,8 @@
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-00000000006a" />
       <src_output_name value="DarkVisionActive" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-00000000006b" />
-      <dst_input_name value="Select" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000086" />
+      <dst_input_name value="In" />
      </Element>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-00000000006b" />
@@ -8717,7 +8747,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-00000000006c" />
       <dst_input_name value="Select" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000086" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-00000000006b" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000086" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000087" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000087" /><src_output_name value="DarkVisionActive" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-00000000006c" /><dst_input_name value="Select" /></Element></links>
    </detail>
   </Element><Element>
    <header>
@@ -8835,7 +8865,7 @@
        <stateOutputs />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a12-000000000086" /><type value="call condition" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000080" /><pos><Element value="300" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /><conditionType value="Script" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a12-000000000087" /><type value="state" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000085" /><pos><Element value="450" /><Element value="150" /></pos></header><detail><nodeName value="Blocked" /><debugLabel value="" /><stateOutputs><Element><name value="DarkVisionActive" /><guid value="8c09272f-b391-4d4e-99bd-b19ff10628e9" /></Element></stateOutputs></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000069" />
@@ -8846,8 +8876,8 @@
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-00000000006a" />
       <src_output_name value="DarkVisionActive" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-00000000006b" />
-      <dst_input_name value="Select" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000086" />
+      <dst_input_name value="In" />
      </Element>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-00000000006b" />
@@ -8855,7 +8885,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-00000000006c" />
       <dst_input_name value="Select" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000086" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-00000000006b" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000086" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000087" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000087" /><src_output_name value="DarkVisionActive" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-00000000006c" /><dst_input_name value="Select" /></Element></links>
    </detail>
   </Element><Element>
    <header>
@@ -8973,7 +9003,7 @@
        <stateOutputs />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a13-000000000086" /><type value="call condition" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000080" /><pos><Element value="300" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /><conditionType value="Script" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a13-000000000087" /><type value="state" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000085" /><pos><Element value="450" /><Element value="150" /></pos></header><detail><nodeName value="Blocked" /><debugLabel value="" /><stateOutputs><Element><name value="DarkVisionActive" /><guid value="8c09272f-b391-4d4e-99bd-b19ff10628e9" /></Element></stateOutputs></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000069" />
@@ -8984,8 +9014,8 @@
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-00000000006a" />
       <src_output_name value="DarkVisionActive" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-00000000006b" />
-      <dst_input_name value="Select" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000086" />
+      <dst_input_name value="In" />
      </Element>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-00000000006b" />
@@ -8993,7 +9023,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-00000000006c" />
       <dst_input_name value="Select" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000086" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-00000000006b" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000086" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000087" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000087" /><src_output_name value="DarkVisionActive" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-00000000006c" /><dst_input_name value="Select" /></Element></links>
    </detail>
   </Element><Element>
    <header>
@@ -9111,7 +9141,7 @@
        <stateOutputs />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a14-000000000086" /><type value="call condition" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000080" /><pos><Element value="300" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /><conditionType value="Script" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a14-000000000087" /><type value="state" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000085" /><pos><Element value="450" /><Element value="150" /></pos></header><detail><nodeName value="Blocked" /><debugLabel value="" /><stateOutputs><Element><name value="DarkVisionActive" /><guid value="8c09272f-b391-4d4e-99bd-b19ff10628e9" /></Element></stateOutputs></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000069" />
@@ -9122,8 +9152,8 @@
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-00000000006a" />
       <src_output_name value="DarkVisionActive" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-00000000006b" />
-      <dst_input_name value="Select" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000086" />
+      <dst_input_name value="In" />
      </Element>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-00000000006b" />
@@ -9131,7 +9161,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-00000000006c" />
       <dst_input_name value="Select" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000086" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-00000000006b" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000086" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000087" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000087" /><src_output_name value="DarkVisionActive" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-00000000006c" /><dst_input_name value="Select" /></Element></links>
    </detail>
   </Element><Element>
    <header>
@@ -9249,7 +9279,7 @@
        <stateOutputs />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a15-000000000086" /><type value="call condition" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000080" /><pos><Element value="300" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /><conditionType value="Script" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a15-000000000087" /><type value="state" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000085" /><pos><Element value="450" /><Element value="150" /></pos></header><detail><nodeName value="Blocked" /><debugLabel value="" /><stateOutputs><Element><name value="DarkVisionActive" /><guid value="8c09272f-b391-4d4e-99bd-b19ff10628e9" /></Element></stateOutputs></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000069" />
@@ -9260,8 +9290,8 @@
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-00000000006a" />
       <src_output_name value="DarkVisionActive" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-00000000006b" />
-      <dst_input_name value="Select" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000086" />
+      <dst_input_name value="In" />
      </Element>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-00000000006b" />
@@ -9269,7 +9299,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-00000000006c" />
       <dst_input_name value="Select" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000086" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-00000000006b" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000086" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000087" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000087" /><src_output_name value="DarkVisionActive" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-00000000006c" /><dst_input_name value="Select" /></Element></links>
    </detail>
   </Element><Element>
    <header>
@@ -9387,7 +9417,7 @@
        <stateOutputs />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a16-000000000086" /><type value="call condition" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000080" /><pos><Element value="300" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /><conditionType value="Script" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a16-000000000087" /><type value="state" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000085" /><pos><Element value="450" /><Element value="150" /></pos></header><detail><nodeName value="Blocked" /><debugLabel value="" /><stateOutputs><Element><name value="DarkVisionActive" /><guid value="8c09272f-b391-4d4e-99bd-b19ff10628e9" /></Element></stateOutputs></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000069" />
@@ -9398,8 +9428,8 @@
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-00000000006a" />
       <src_output_name value="DarkVisionActive" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-00000000006b" />
-      <dst_input_name value="Select" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000086" />
+      <dst_input_name value="In" />
      </Element>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-00000000006b" />
@@ -9407,7 +9437,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-00000000006c" />
       <dst_input_name value="Select" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000086" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-00000000006b" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000086" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000087" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000087" /><src_output_name value="DarkVisionActive" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-00000000006c" /><dst_input_name value="Select" /></Element></links>
    </detail>
   </Element><Element>
    <header>
@@ -9525,7 +9555,7 @@
        <stateOutputs />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a17-000000000086" /><type value="call condition" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000080" /><pos><Element value="300" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /><conditionType value="Script" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a17-000000000087" /><type value="state" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000085" /><pos><Element value="450" /><Element value="150" /></pos></header><detail><nodeName value="Blocked" /><debugLabel value="" /><stateOutputs><Element><name value="DarkVisionActive" /><guid value="8c09272f-b391-4d4e-99bd-b19ff10628e9" /></Element></stateOutputs></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000069" />
@@ -9536,8 +9566,8 @@
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-00000000006a" />
       <src_output_name value="DarkVisionActive" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-00000000006b" />
-      <dst_input_name value="Select" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000086" />
+      <dst_input_name value="In" />
      </Element>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-00000000006b" />
@@ -9545,7 +9575,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-00000000006c" />
       <dst_input_name value="Select" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000086" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-00000000006b" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000086" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000087" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000087" /><src_output_name value="DarkVisionActive" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-00000000006c" /><dst_input_name value="Select" /></Element></links>
    </detail>
   </Element><Element>
    <header>
@@ -9663,7 +9693,7 @@
        <stateOutputs />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a18-000000000086" /><type value="call condition" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000080" /><pos><Element value="300" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /><conditionType value="Script" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a18-000000000087" /><type value="state" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000085" /><pos><Element value="450" /><Element value="150" /></pos></header><detail><nodeName value="Blocked" /><debugLabel value="" /><stateOutputs><Element><name value="DarkVisionActive" /><guid value="8c09272f-b391-4d4e-99bd-b19ff10628e9" /></Element></stateOutputs></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000069" />
@@ -9674,8 +9704,8 @@
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-00000000006a" />
       <src_output_name value="DarkVisionActive" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-00000000006b" />
-      <dst_input_name value="Select" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000086" />
+      <dst_input_name value="In" />
      </Element>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-00000000006b" />
@@ -9683,7 +9713,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-00000000006c" />
       <dst_input_name value="Select" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000086" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-00000000006b" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000086" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000087" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000087" /><src_output_name value="DarkVisionActive" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-00000000006c" /><dst_input_name value="Select" /></Element></links>
    </detail>
   </Element><Element>
    <header>
@@ -9801,7 +9831,7 @@
        <stateOutputs />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a19-000000000086" /><type value="call condition" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000080" /><pos><Element value="300" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /><conditionType value="Script" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a19-000000000087" /><type value="state" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000085" /><pos><Element value="450" /><Element value="150" /></pos></header><detail><nodeName value="Blocked" /><debugLabel value="" /><stateOutputs><Element><name value="DarkVisionActive" /><guid value="8c09272f-b391-4d4e-99bd-b19ff10628e9" /></Element></stateOutputs></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000069" />
@@ -9812,8 +9842,8 @@
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-00000000006a" />
       <src_output_name value="DarkVisionActive" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-00000000006b" />
-      <dst_input_name value="Select" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000086" />
+      <dst_input_name value="In" />
      </Element>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-00000000006b" />
@@ -9821,7 +9851,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-00000000006c" />
       <dst_input_name value="Select" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000086" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-00000000006b" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000086" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000087" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000087" /><src_output_name value="DarkVisionActive" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-00000000006c" /><dst_input_name value="Select" /></Element></links>
    </detail>
   </Element><Element>
    <header>
@@ -9939,7 +9969,7 @@
        <stateOutputs />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000086" /><type value="call condition" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000080" /><pos><Element value="300" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /><conditionType value="Script" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000087" /><type value="state" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000085" /><pos><Element value="450" /><Element value="150" /></pos></header><detail><nodeName value="Blocked" /><debugLabel value="" /><stateOutputs><Element><name value="DarkVisionActive" /><guid value="8c09272f-b391-4d4e-99bd-b19ff10628e9" /></Element></stateOutputs></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000069" />
@@ -9950,8 +9980,8 @@
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-00000000006a" />
       <src_output_name value="DarkVisionActive" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-00000000006b" />
-      <dst_input_name value="Select" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000086" />
+      <dst_input_name value="In" />
      </Element>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-00000000006b" />
@@ -9959,7 +9989,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-00000000006c" />
       <dst_input_name value="Select" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000086" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-00000000006b" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000086" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000087" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000087" /><src_output_name value="DarkVisionActive" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-00000000006c" /><dst_input_name value="Select" /></Element></links>
    </detail>
   </Element><Element>
    <header>
@@ -10077,7 +10107,7 @@
        <stateOutputs />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000086" /><type value="call condition" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000080" /><pos><Element value="300" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /><conditionType value="Script" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000087" /><type value="state" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000085" /><pos><Element value="450" /><Element value="150" /></pos></header><detail><nodeName value="Blocked" /><debugLabel value="" /><stateOutputs><Element><name value="DarkVisionActive" /><guid value="8c09272f-b391-4d4e-99bd-b19ff10628e9" /></Element></stateOutputs></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000069" />
@@ -10088,8 +10118,8 @@
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-00000000006a" />
       <src_output_name value="DarkVisionActive" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-00000000006b" />
-      <dst_input_name value="Select" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000086" />
+      <dst_input_name value="In" />
      </Element>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-00000000006b" />
@@ -10097,7 +10127,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-00000000006c" />
       <dst_input_name value="Select" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000086" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-00000000006b" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000086" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000087" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000087" /><src_output_name value="DarkVisionActive" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-00000000006c" /><dst_input_name value="Select" /></Element></links>
    </detail>
   </Element><Element>
    <header>
@@ -10215,7 +10245,7 @@
        <stateOutputs />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000086" /><type value="call condition" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000080" /><pos><Element value="300" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /><conditionType value="Script" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000087" /><type value="state" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000085" /><pos><Element value="450" /><Element value="150" /></pos></header><detail><nodeName value="Blocked" /><debugLabel value="" /><stateOutputs><Element><name value="DarkVisionActive" /><guid value="8c09272f-b391-4d4e-99bd-b19ff10628e9" /></Element></stateOutputs></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000069" />
@@ -10226,8 +10256,8 @@
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-00000000006a" />
       <src_output_name value="DarkVisionActive" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-00000000006b" />
-      <dst_input_name value="Select" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000086" />
+      <dst_input_name value="In" />
      </Element>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-00000000006b" />
@@ -10235,7 +10265,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-00000000006c" />
       <dst_input_name value="Select" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000086" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-00000000006b" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000086" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000087" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000087" /><src_output_name value="DarkVisionActive" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-00000000006c" /><dst_input_name value="Select" /></Element></links>
    </detail>
   </Element><Element>
    <header>
@@ -10353,7 +10383,7 @@
        <stateOutputs />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000086" /><type value="call condition" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000080" /><pos><Element value="300" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /><conditionType value="Script" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000087" /><type value="state" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000085" /><pos><Element value="450" /><Element value="150" /></pos></header><detail><nodeName value="Blocked" /><debugLabel value="" /><stateOutputs><Element><name value="DarkVisionActive" /><guid value="8c09272f-b391-4d4e-99bd-b19ff10628e9" /></Element></stateOutputs></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000069" />
@@ -10364,8 +10394,8 @@
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-00000000006a" />
       <src_output_name value="DarkVisionActive" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-00000000006b" />
-      <dst_input_name value="Select" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000086" />
+      <dst_input_name value="In" />
      </Element>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-00000000006b" />
@@ -10373,7 +10403,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-00000000006c" />
       <dst_input_name value="Select" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000086" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-00000000006b" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000086" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000087" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000087" /><src_output_name value="DarkVisionActive" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-00000000006c" /><dst_input_name value="Select" /></Element></links>
    </detail>
   </Element><Element>
    <header>
@@ -10491,7 +10521,7 @@
        <stateOutputs />
       </detail>
      </Element>
-    </nodes>
+    <Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000086" /><type value="call condition" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000080" /><pos><Element value="300" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /><conditionType value="Script" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000087" /><type value="state" /><context_guid value="" /><ref_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000085" /><pos><Element value="450" /><Element value="150" /></pos></header><detail><nodeName value="Blocked" /><debugLabel value="" /><stateOutputs><Element><name value="DarkVisionActive" /><guid value="8c09272f-b391-4d4e-99bd-b19ff10628e9" /></Element></stateOutputs></detail></Element></nodes>
     <links>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000069" />
@@ -10502,8 +10532,8 @@
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-00000000006a" />
       <src_output_name value="DarkVisionActive" />
-      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-00000000006b" />
-      <dst_input_name value="Select" />
+      <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000086" />
+      <dst_input_name value="In" />
      </Element>
      <Element>
       <src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-00000000006b" />
@@ -10511,7 +10541,7 @@
       <dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-00000000006c" />
       <dst_input_name value="Select" />
      </Element>
-    </links>
+    <Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000086" /><src_output_name value="True" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-00000000006b" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000086" /><src_output_name value="False" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000087" /><dst_input_name value="Select" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000087" /><src_output_name value="DarkVisionActive" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-00000000006c" /><dst_input_name value="Select" /></Element></links>
    </detail>
-  </Element></graphs>
+  </Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a10-000000000080" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000002" /><name value="PropHunt_LocalIsHider" /><type value="condition" /><context_guid value="" /></header><detail><pos><Element value="0" /><Element value="0" /></pos><constant value="true" /><inputs /><outputs><Element><name value="Result" /><typeId><domain value="env" /><guid value="03211ee1-b8d3-42a5-bfdc-296fc535fe43" /></typeId><value value="false" /></Element></outputs><nodes><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a10-000000000081" /><type value="begin" /><context_guid value="" /><ref_guid value="" /><pos><Element value="0" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a10-000000000082" /><type value="call_function" /><context_guid value="" /><ref_guid value="a7fe334c-39db-44fb-92c6-52b2e8ce90e2" /><pos><Element value="200" /><Element value="0" /></pos></header><detail><nodeName value="Utils::GetSchematycLocalPlayerEntity" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a10-000000000083" /><type value="call_function" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="450" /><Element value="0" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a10-000000000084" /><type value="return" /><context_guid value="" /><ref_guid value="" /><pos><Element value="750" /><Element value="0" /></pos></header><detail><nodeName value="Return" /><debugLabel value="" /><Result value="false" /></detail></Element></nodes><links><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000081" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000082" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000082" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000083" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000082" /><src_output_name value="Entity" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000083" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000083" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000084" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000083" /><src_output_name value="ContainsSpecificItem" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a10-000000000084" /><dst_input_name value="Result" /></Element></links></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a11-000000000080" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000002" /><name value="PropHunt_LocalIsHider" /><type value="condition" /><context_guid value="" /></header><detail><pos><Element value="0" /><Element value="0" /></pos><constant value="true" /><inputs /><outputs><Element><name value="Result" /><typeId><domain value="env" /><guid value="03211ee1-b8d3-42a5-bfdc-296fc535fe43" /></typeId><value value="false" /></Element></outputs><nodes><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a11-000000000081" /><type value="begin" /><context_guid value="" /><ref_guid value="" /><pos><Element value="0" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a11-000000000082" /><type value="call_function" /><context_guid value="" /><ref_guid value="a7fe334c-39db-44fb-92c6-52b2e8ce90e2" /><pos><Element value="200" /><Element value="0" /></pos></header><detail><nodeName value="Utils::GetSchematycLocalPlayerEntity" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a11-000000000083" /><type value="call_function" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="450" /><Element value="0" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a11-000000000084" /><type value="return" /><context_guid value="" /><ref_guid value="" /><pos><Element value="750" /><Element value="0" /></pos></header><detail><nodeName value="Return" /><debugLabel value="" /><Result value="false" /></detail></Element></nodes><links><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000081" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000082" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000082" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000083" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000082" /><src_output_name value="Entity" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000083" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000083" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000084" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000083" /><src_output_name value="ContainsSpecificItem" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a11-000000000084" /><dst_input_name value="Result" /></Element></links></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a12-000000000080" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000002" /><name value="PropHunt_LocalIsHider" /><type value="condition" /><context_guid value="" /></header><detail><pos><Element value="0" /><Element value="0" /></pos><constant value="true" /><inputs /><outputs><Element><name value="Result" /><typeId><domain value="env" /><guid value="03211ee1-b8d3-42a5-bfdc-296fc535fe43" /></typeId><value value="false" /></Element></outputs><nodes><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a12-000000000081" /><type value="begin" /><context_guid value="" /><ref_guid value="" /><pos><Element value="0" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a12-000000000082" /><type value="call_function" /><context_guid value="" /><ref_guid value="a7fe334c-39db-44fb-92c6-52b2e8ce90e2" /><pos><Element value="200" /><Element value="0" /></pos></header><detail><nodeName value="Utils::GetSchematycLocalPlayerEntity" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a12-000000000083" /><type value="call_function" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="450" /><Element value="0" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a12-000000000084" /><type value="return" /><context_guid value="" /><ref_guid value="" /><pos><Element value="750" /><Element value="0" /></pos></header><detail><nodeName value="Return" /><debugLabel value="" /><Result value="false" /></detail></Element></nodes><links><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000081" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000082" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000082" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000083" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000082" /><src_output_name value="Entity" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000083" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000083" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000084" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000083" /><src_output_name value="ContainsSpecificItem" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a12-000000000084" /><dst_input_name value="Result" /></Element></links></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a13-000000000080" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000002" /><name value="PropHunt_LocalIsHider" /><type value="condition" /><context_guid value="" /></header><detail><pos><Element value="0" /><Element value="0" /></pos><constant value="true" /><inputs /><outputs><Element><name value="Result" /><typeId><domain value="env" /><guid value="03211ee1-b8d3-42a5-bfdc-296fc535fe43" /></typeId><value value="false" /></Element></outputs><nodes><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a13-000000000081" /><type value="begin" /><context_guid value="" /><ref_guid value="" /><pos><Element value="0" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a13-000000000082" /><type value="call_function" /><context_guid value="" /><ref_guid value="a7fe334c-39db-44fb-92c6-52b2e8ce90e2" /><pos><Element value="200" /><Element value="0" /></pos></header><detail><nodeName value="Utils::GetSchematycLocalPlayerEntity" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a13-000000000083" /><type value="call_function" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="450" /><Element value="0" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a13-000000000084" /><type value="return" /><context_guid value="" /><ref_guid value="" /><pos><Element value="750" /><Element value="0" /></pos></header><detail><nodeName value="Return" /><debugLabel value="" /><Result value="false" /></detail></Element></nodes><links><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000081" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000082" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000082" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000083" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000082" /><src_output_name value="Entity" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000083" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000083" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000084" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000083" /><src_output_name value="ContainsSpecificItem" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a13-000000000084" /><dst_input_name value="Result" /></Element></links></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a14-000000000080" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000002" /><name value="PropHunt_LocalIsHider" /><type value="condition" /><context_guid value="" /></header><detail><pos><Element value="0" /><Element value="0" /></pos><constant value="true" /><inputs /><outputs><Element><name value="Result" /><typeId><domain value="env" /><guid value="03211ee1-b8d3-42a5-bfdc-296fc535fe43" /></typeId><value value="false" /></Element></outputs><nodes><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a14-000000000081" /><type value="begin" /><context_guid value="" /><ref_guid value="" /><pos><Element value="0" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a14-000000000082" /><type value="call_function" /><context_guid value="" /><ref_guid value="a7fe334c-39db-44fb-92c6-52b2e8ce90e2" /><pos><Element value="200" /><Element value="0" /></pos></header><detail><nodeName value="Utils::GetSchematycLocalPlayerEntity" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a14-000000000083" /><type value="call_function" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="450" /><Element value="0" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a14-000000000084" /><type value="return" /><context_guid value="" /><ref_guid value="" /><pos><Element value="750" /><Element value="0" /></pos></header><detail><nodeName value="Return" /><debugLabel value="" /><Result value="false" /></detail></Element></nodes><links><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000081" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000082" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000082" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000083" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000082" /><src_output_name value="Entity" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000083" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000083" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000084" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000083" /><src_output_name value="ContainsSpecificItem" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a14-000000000084" /><dst_input_name value="Result" /></Element></links></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a15-000000000080" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000002" /><name value="PropHunt_LocalIsHider" /><type value="condition" /><context_guid value="" /></header><detail><pos><Element value="0" /><Element value="0" /></pos><constant value="true" /><inputs /><outputs><Element><name value="Result" /><typeId><domain value="env" /><guid value="03211ee1-b8d3-42a5-bfdc-296fc535fe43" /></typeId><value value="false" /></Element></outputs><nodes><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a15-000000000081" /><type value="begin" /><context_guid value="" /><ref_guid value="" /><pos><Element value="0" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a15-000000000082" /><type value="call_function" /><context_guid value="" /><ref_guid value="a7fe334c-39db-44fb-92c6-52b2e8ce90e2" /><pos><Element value="200" /><Element value="0" /></pos></header><detail><nodeName value="Utils::GetSchematycLocalPlayerEntity" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a15-000000000083" /><type value="call_function" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="450" /><Element value="0" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a15-000000000084" /><type value="return" /><context_guid value="" /><ref_guid value="" /><pos><Element value="750" /><Element value="0" /></pos></header><detail><nodeName value="Return" /><debugLabel value="" /><Result value="false" /></detail></Element></nodes><links><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000081" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000082" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000082" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000083" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000082" /><src_output_name value="Entity" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000083" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000083" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000084" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000083" /><src_output_name value="ContainsSpecificItem" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a15-000000000084" /><dst_input_name value="Result" /></Element></links></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a16-000000000080" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000002" /><name value="PropHunt_LocalIsHider" /><type value="condition" /><context_guid value="" /></header><detail><pos><Element value="0" /><Element value="0" /></pos><constant value="true" /><inputs /><outputs><Element><name value="Result" /><typeId><domain value="env" /><guid value="03211ee1-b8d3-42a5-bfdc-296fc535fe43" /></typeId><value value="false" /></Element></outputs><nodes><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a16-000000000081" /><type value="begin" /><context_guid value="" /><ref_guid value="" /><pos><Element value="0" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a16-000000000082" /><type value="call_function" /><context_guid value="" /><ref_guid value="a7fe334c-39db-44fb-92c6-52b2e8ce90e2" /><pos><Element value="200" /><Element value="0" /></pos></header><detail><nodeName value="Utils::GetSchematycLocalPlayerEntity" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a16-000000000083" /><type value="call_function" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="450" /><Element value="0" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a16-000000000084" /><type value="return" /><context_guid value="" /><ref_guid value="" /><pos><Element value="750" /><Element value="0" /></pos></header><detail><nodeName value="Return" /><debugLabel value="" /><Result value="false" /></detail></Element></nodes><links><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000081" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000082" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000082" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000083" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000082" /><src_output_name value="Entity" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000083" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000083" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000084" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000083" /><src_output_name value="ContainsSpecificItem" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a16-000000000084" /><dst_input_name value="Result" /></Element></links></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a17-000000000080" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000002" /><name value="PropHunt_LocalIsHider" /><type value="condition" /><context_guid value="" /></header><detail><pos><Element value="0" /><Element value="0" /></pos><constant value="true" /><inputs /><outputs><Element><name value="Result" /><typeId><domain value="env" /><guid value="03211ee1-b8d3-42a5-bfdc-296fc535fe43" /></typeId><value value="false" /></Element></outputs><nodes><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a17-000000000081" /><type value="begin" /><context_guid value="" /><ref_guid value="" /><pos><Element value="0" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a17-000000000082" /><type value="call_function" /><context_guid value="" /><ref_guid value="a7fe334c-39db-44fb-92c6-52b2e8ce90e2" /><pos><Element value="200" /><Element value="0" /></pos></header><detail><nodeName value="Utils::GetSchematycLocalPlayerEntity" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a17-000000000083" /><type value="call_function" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="450" /><Element value="0" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a17-000000000084" /><type value="return" /><context_guid value="" /><ref_guid value="" /><pos><Element value="750" /><Element value="0" /></pos></header><detail><nodeName value="Return" /><debugLabel value="" /><Result value="false" /></detail></Element></nodes><links><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000081" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000082" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000082" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000083" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000082" /><src_output_name value="Entity" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000083" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000083" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000084" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000083" /><src_output_name value="ContainsSpecificItem" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a17-000000000084" /><dst_input_name value="Result" /></Element></links></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a18-000000000080" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000002" /><name value="PropHunt_LocalIsHider" /><type value="condition" /><context_guid value="" /></header><detail><pos><Element value="0" /><Element value="0" /></pos><constant value="true" /><inputs /><outputs><Element><name value="Result" /><typeId><domain value="env" /><guid value="03211ee1-b8d3-42a5-bfdc-296fc535fe43" /></typeId><value value="false" /></Element></outputs><nodes><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a18-000000000081" /><type value="begin" /><context_guid value="" /><ref_guid value="" /><pos><Element value="0" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a18-000000000082" /><type value="call_function" /><context_guid value="" /><ref_guid value="a7fe334c-39db-44fb-92c6-52b2e8ce90e2" /><pos><Element value="200" /><Element value="0" /></pos></header><detail><nodeName value="Utils::GetSchematycLocalPlayerEntity" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a18-000000000083" /><type value="call_function" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="450" /><Element value="0" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a18-000000000084" /><type value="return" /><context_guid value="" /><ref_guid value="" /><pos><Element value="750" /><Element value="0" /></pos></header><detail><nodeName value="Return" /><debugLabel value="" /><Result value="false" /></detail></Element></nodes><links><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000081" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000082" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000082" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000083" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000082" /><src_output_name value="Entity" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000083" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000083" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000084" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000083" /><src_output_name value="ContainsSpecificItem" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a18-000000000084" /><dst_input_name value="Result" /></Element></links></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a19-000000000080" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000002" /><name value="PropHunt_LocalIsHider" /><type value="condition" /><context_guid value="" /></header><detail><pos><Element value="0" /><Element value="0" /></pos><constant value="true" /><inputs /><outputs><Element><name value="Result" /><typeId><domain value="env" /><guid value="03211ee1-b8d3-42a5-bfdc-296fc535fe43" /></typeId><value value="false" /></Element></outputs><nodes><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a19-000000000081" /><type value="begin" /><context_guid value="" /><ref_guid value="" /><pos><Element value="0" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a19-000000000082" /><type value="call_function" /><context_guid value="" /><ref_guid value="a7fe334c-39db-44fb-92c6-52b2e8ce90e2" /><pos><Element value="200" /><Element value="0" /></pos></header><detail><nodeName value="Utils::GetSchematycLocalPlayerEntity" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a19-000000000083" /><type value="call_function" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="450" /><Element value="0" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a19-000000000084" /><type value="return" /><context_guid value="" /><ref_guid value="" /><pos><Element value="750" /><Element value="0" /></pos></header><detail><nodeName value="Return" /><debugLabel value="" /><Result value="false" /></detail></Element></nodes><links><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000081" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000082" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000082" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000083" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000082" /><src_output_name value="Entity" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000083" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000083" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000084" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000083" /><src_output_name value="ContainsSpecificItem" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a19-000000000084" /><dst_input_name value="Result" /></Element></links></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000080" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000002" /><name value="PropHunt_LocalIsHider" /><type value="condition" /><context_guid value="" /></header><detail><pos><Element value="0" /><Element value="0" /></pos><constant value="true" /><inputs /><outputs><Element><name value="Result" /><typeId><domain value="env" /><guid value="03211ee1-b8d3-42a5-bfdc-296fc535fe43" /></typeId><value value="false" /></Element></outputs><nodes><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000081" /><type value="begin" /><context_guid value="" /><ref_guid value="" /><pos><Element value="0" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000082" /><type value="call_function" /><context_guid value="" /><ref_guid value="a7fe334c-39db-44fb-92c6-52b2e8ce90e2" /><pos><Element value="200" /><Element value="0" /></pos></header><detail><nodeName value="Utils::GetSchematycLocalPlayerEntity" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000083" /><type value="call_function" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="450" /><Element value="0" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000084" /><type value="return" /><context_guid value="" /><ref_guid value="" /><pos><Element value="750" /><Element value="0" /></pos></header><detail><nodeName value="Return" /><debugLabel value="" /><Result value="false" /></detail></Element></nodes><links><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000081" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000082" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000082" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000083" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000082" /><src_output_name value="Entity" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000083" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000083" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000084" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000083" /><src_output_name value="ContainsSpecificItem" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1a-000000000084" /><dst_input_name value="Result" /></Element></links></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000080" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000002" /><name value="PropHunt_LocalIsHider" /><type value="condition" /><context_guid value="" /></header><detail><pos><Element value="0" /><Element value="0" /></pos><constant value="true" /><inputs /><outputs><Element><name value="Result" /><typeId><domain value="env" /><guid value="03211ee1-b8d3-42a5-bfdc-296fc535fe43" /></typeId><value value="false" /></Element></outputs><nodes><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000081" /><type value="begin" /><context_guid value="" /><ref_guid value="" /><pos><Element value="0" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000082" /><type value="call_function" /><context_guid value="" /><ref_guid value="a7fe334c-39db-44fb-92c6-52b2e8ce90e2" /><pos><Element value="200" /><Element value="0" /></pos></header><detail><nodeName value="Utils::GetSchematycLocalPlayerEntity" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000083" /><type value="call_function" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="450" /><Element value="0" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000084" /><type value="return" /><context_guid value="" /><ref_guid value="" /><pos><Element value="750" /><Element value="0" /></pos></header><detail><nodeName value="Return" /><debugLabel value="" /><Result value="false" /></detail></Element></nodes><links><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000081" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000082" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000082" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000083" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000082" /><src_output_name value="Entity" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000083" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000083" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000084" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000083" /><src_output_name value="ContainsSpecificItem" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1b-000000000084" /><dst_input_name value="Result" /></Element></links></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000080" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000002" /><name value="PropHunt_LocalIsHider" /><type value="condition" /><context_guid value="" /></header><detail><pos><Element value="0" /><Element value="0" /></pos><constant value="true" /><inputs /><outputs><Element><name value="Result" /><typeId><domain value="env" /><guid value="03211ee1-b8d3-42a5-bfdc-296fc535fe43" /></typeId><value value="false" /></Element></outputs><nodes><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000081" /><type value="begin" /><context_guid value="" /><ref_guid value="" /><pos><Element value="0" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000082" /><type value="call_function" /><context_guid value="" /><ref_guid value="a7fe334c-39db-44fb-92c6-52b2e8ce90e2" /><pos><Element value="200" /><Element value="0" /></pos></header><detail><nodeName value="Utils::GetSchematycLocalPlayerEntity" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000083" /><type value="call_function" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="450" /><Element value="0" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000084" /><type value="return" /><context_guid value="" /><ref_guid value="" /><pos><Element value="750" /><Element value="0" /></pos></header><detail><nodeName value="Return" /><debugLabel value="" /><Result value="false" /></detail></Element></nodes><links><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000081" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000082" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000082" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000083" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000082" /><src_output_name value="Entity" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000083" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000083" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000084" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000083" /><src_output_name value="ContainsSpecificItem" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1c-000000000084" /><dst_input_name value="Result" /></Element></links></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000080" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000002" /><name value="PropHunt_LocalIsHider" /><type value="condition" /><context_guid value="" /></header><detail><pos><Element value="0" /><Element value="0" /></pos><constant value="true" /><inputs /><outputs><Element><name value="Result" /><typeId><domain value="env" /><guid value="03211ee1-b8d3-42a5-bfdc-296fc535fe43" /></typeId><value value="false" /></Element></outputs><nodes><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000081" /><type value="begin" /><context_guid value="" /><ref_guid value="" /><pos><Element value="0" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000082" /><type value="call_function" /><context_guid value="" /><ref_guid value="a7fe334c-39db-44fb-92c6-52b2e8ce90e2" /><pos><Element value="200" /><Element value="0" /></pos></header><detail><nodeName value="Utils::GetSchematycLocalPlayerEntity" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000083" /><type value="call_function" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="450" /><Element value="0" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000084" /><type value="return" /><context_guid value="" /><ref_guid value="" /><pos><Element value="750" /><Element value="0" /></pos></header><detail><nodeName value="Return" /><debugLabel value="" /><Result value="false" /></detail></Element></nodes><links><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000081" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000082" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000082" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000083" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000082" /><src_output_name value="Entity" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000083" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000083" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000084" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000083" /><src_output_name value="ContainsSpecificItem" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1d-000000000084" /><dst_input_name value="Result" /></Element></links></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000080" /><scope_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000002" /><name value="PropHunt_LocalIsHider" /><type value="condition" /><context_guid value="" /></header><detail><pos><Element value="0" /><Element value="0" /></pos><constant value="true" /><inputs /><outputs><Element><name value="Result" /><typeId><domain value="env" /><guid value="03211ee1-b8d3-42a5-bfdc-296fc535fe43" /></typeId><value value="false" /></Element></outputs><nodes><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000081" /><type value="begin" /><context_guid value="" /><ref_guid value="" /><pos><Element value="0" /><Element value="0" /></pos></header><detail><nodeName value="PropHunt_LocalIsHider" /><debugLabel value="" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000082" /><type value="call_function" /><context_guid value="" /><ref_guid value="a7fe334c-39db-44fb-92c6-52b2e8ce90e2" /><pos><Element value="200" /><Element value="0" /></pos></header><detail><nodeName value="Utils::GetSchematycLocalPlayerEntity" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000083" /><type value="call_function" /><context_guid value="" /><ref_guid value="8cbc79a9-b9d4-404b-a325-fd7134ac0e2b" /><pos><Element value="450" /><Element value="0" /></pos></header><detail><nodeName value="Utils::InventoryContainsSpecificItem" /><debugLabel value="" /><functionType value="EnvGlobal" /><functionMode value="imperative" /><Target value="0" /><Collection value="items" /><InventoryIndex value="0" /><Name value="2tToolDistractionWT0006Decoys" /><AllowSkins value="true" /></detail></Element><Element><header><guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000084" /><type value="return" /><context_guid value="" /><ref_guid value="" /><pos><Element value="750" /><Element value="0" /></pos></header><detail><nodeName value="Return" /><debugLabel value="" /><Result value="false" /></detail></Element></nodes><links><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000081" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000082" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000082" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000083" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000082" /><src_output_name value="Entity" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000083" /><dst_input_name value="Target" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000083" /><src_output_name value="Out" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000084" /><dst_input_name value="In" /></Element><Element><src_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000083" /><src_output_name value="ContainsSpecificItem" /><dst_node_guid value="5e1f0a22-7b3c-4d9e-8a1e-000000000084" /><dst_input_name value="Result" /></Element></links></detail></Element></graphs>
 </schematyc>

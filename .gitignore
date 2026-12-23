@@ -8,7 +8,7 @@
 !notes/PLAN_prophunt.md
 !notes/staging/levels/*.json
 !notes/staging/elements/*.xml
-!notes/staging/prophunt_prop.xml.v21_glow_bright
+!notes/staging/prophunt_prop.xml.v23_interaction_hider
 !notes/staging/prophunt_interface.xml.v3_props15
 !tools/**/*.py
 !tools/**/*.js
